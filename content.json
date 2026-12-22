@@ -193,6 +193,21 @@
       "map": "Castelul Corvinilor Hunedoara"
     },
     {
+      "id": "apartament",
+      "kind": "listing",
+      "title": "Apartament 2 camere de închiriat",
+      "town": "Petroșani",
+      "kicker": "Se oferă · chirie",
+      "tags": [
+        "2 camere",
+        "Mobilat",
+        "Disponibil acum"
+      ],
+      "price": "200 € / lună",
+      "text": "Apartament cu două camere, mobilat și utilat, disponibil acum pentru închiriere în Petroșani.",
+      "map": "Petroșani"
+    },
+    {
       "id": "creasta",
       "kind": "event",
       "example": true,
