@@ -17,14 +17,14 @@ Portal comunitar pentru Petroșani, Petrila, Aninoasa, Vulcan, Lupeni și Urican
 
 ## Conținut
 
-- Locurile de văzut, excursiile și anunțul de apartament sunt reale.
+- Locurile de văzut și excursiile sunt reale.
 - Evenimentele sunt **exemple** (marcate „Exemplu” pe site), cu date calculate față de ziua curentă, până vin evenimente trimise de oameni.
 - Tot conținutul (locuri, excursii, anunțuri, evenimente, textele secțiunilor, numerele utile) stă în `content.json`. Se editează din aplicația Organizator (tab-ul „Site-uri”), care face commit pe acest fișier; formularele sunt descrise în `admin/schema.json`.
 - Datele evenimentelor: `"2026-10-10"` (fixă), `{"inDays": 12}` sau `{"weekday": 0}` (următoarea duminică), ca exemplele să nu pară vechi.
 
 ## Fotografii
 
-Fotografiile apartamentului sunt reale. Restul sunt de pe Unsplash (licență Unsplash, uz comercial permis): Munții Parâng (Bostan Florin Cătălin), iar pentru lac, drumuri, pârtie, concert și festival sunt **fotografii ilustrative**.
+Fotografiile sunt de pe Unsplash (licență Unsplash, uz comercial permis): Munții Parâng (Bostan Florin Cătălin), iar pentru lac, drumuri, pârtie, concert și festival sunt **fotografii ilustrative**.
 
 ## Rulare locală
 
